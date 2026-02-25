@@ -1,0 +1,28 @@
+1.-¿Qué realizaría este comando?
+Describirlo paso por paso
+cd /etc; ls | grep cron
+
+hace cd (change dir) hacia /etc (ruta/etc) y pipeamos la salida de ls (list) a grep buscando por 'cron'
+y nos muestra archivos en /etc que tengan cron en el nombre
+
+2.-¿Qué realizaría este comando?
+Describirlo paso por paso
+echo "alias code=codium" >> .bashrc
+
+ponemos "alias code=codium" en stdout y utilizando >> lo apendeamos al final de .bashrc
+.bashrc es el archivo que se ejecuta cada vez que abres una terminal.
+haciendo que interprete code como codium
+
+3.-¿Qué realizaría este comando?
+Describirlo paso por paso
+echo $PATH; export PATH=/usr/bin/vim:$PATH
+
+hacemos echo del path.
+y en otra linea hacemos nuestro path: /usr/bin/vim:$PATH. Solo en esta session.
+por ejemplo mi path se ve asi despues de hacerlo.
+/usr/bin/vim:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin:/home/diechie/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/diechie/.local/bin:/home/diechie/.local/bin:/home/diechie/.local/bin
+
+diechie@diechie-HP-Laptop-15-da0xxx:~/Documents/examenOS$ whereis vim
+vim: /usr/bin/vim /etc/vim /usr/share/vim /usr/share/man/man1/vim.1.gz
+
+ahora nuestra session puede encontrar vim en /usr/bin/vim
